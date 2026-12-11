@@ -1,621 +1,185 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <base href="../">
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KS9QQBL4');</script>
-<!-- End Google Tag Manager -->
-    <meta name="google-site-verification" content="ZA7QjRbmmMDUPE6-TFTXAARiqqKcuY2vjA8LfvAD3cY" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    
-    <!-- Forzar al navegador a NO usar caché -->
+    <meta name="google-site-verification" content="ZA7QjRbmmMDUPE6-TFTXAARiqqKcuY2vjA8LfvAD3cY">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <title>Gran Catador — Supermercado y Bodegón en Barinas | Delivery de licores y víveres</title>
-    <link rel="canonical" href="https://gran-catador.pages.dev/">
-    <meta name="description"
-        content="Supermercado y Bodegón en Barinas con delivery a domicilio. Licores, víveres, snacks y más. Pide por WhatsApp, acepta Pago Móvil, Zelle y efectivo. Abierto todos los días 8AM–9PM.">
-    <meta name="keywords" content="supermercado, bodegón, licores, víveres, snacks, delivery, Barinas, Venezuela, Gran Catador, el catador, catador barinas, bodegon barinas, fiestas barinas, vinos, cervezas, cocteles">
-    <meta name="author" content="Gran Catador C.A.">
-    <meta name="robots" content="index, follow">
-
-    <meta property="og:title" content="Gran Catador – Supermercado y Bodegón en Barinas | Delivery de licores">
-    <meta property="og:description" content="Supermercado y Bodegón en Barinas con delivery a domicilio. Licores, víveres, snacks y más. Pide por WhatsApp, acepta Pago Móvil, Zelle y efectivo. Abierto todos los días 8AM–9PM.">
-    <meta property="og:image" content="https://gran-catador.pages.dev/assets/img/logo_circle.png">
-    <meta property="og:url" content="https://gran-catador.pages.dev/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Gran Catador">
-    <meta property="og:locale" content="es_VE">
-
-    <!-- Twitter Card data -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Gran Catador – Supermercado y Bodegón en Barinas">
-    <meta name="twitter:description" content="Descubre nuestro catálogo en línea. Licores, víveres y snacks con delivery en Barinas.">
-    <meta name="twitter:image" content="https://gran-catador.pages.dev/assets/img/logo_circle.png">
-
-    <link rel="manifest" href="../manifest.json">
     <meta name="theme-color" content="#0B132B">
-    <link rel="apple-touch-icon" href="../logo.webp">
+    <title>Nos mudamos a elcatadorbarinas.vercel.app</title>
+    <link rel="icon" type="image/webp" href="/assets/img/logo-32x32.webp">
+    <link rel="apple-touch-icon" href="/logo.webp">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    <!-- Preconnect a CDNs externos para acelerar DNS/TLS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+        :root {
+            --bg-dark: #0B132B;
+            --bg-mid: #162244;
+            --card-bg: rgba(255, 255, 255, 0.06);
+            --card-border: rgba(255, 255, 255, 0.14);
+            --accent: #F59E0B;
+            --accent-hover: #FBBF24;
+            --text-main: #F8FAFC;
+            --text-muted: #CBD5E1;
+        }
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+        html, body {
+            min-height: 100%;
+            font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: radial-gradient(circle at top center, var(--bg-mid) 0%, var(--bg-dark) 70%);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+        }
 
-    <link rel="stylesheet" href="../assets/css/responsive.css?v=2.1">
-    <link rel="stylesheet" href="../assets/css/main.css?v=2.1">
-    <link rel="stylesheet" href="../assets/css/styles.css">
-    <link rel="stylesheet" href="../assets/css/config.css">
-    
-    <!-- Módulos CSS extraídos -->
-    <link rel="stylesheet" href="../assets/css/modules/modals.css">
-    <link rel="stylesheet" href="../assets/css/modules/sidebar.css">
-    <link rel="stylesheet" href="../assets/css/modules/products.css?v=2.1">
-    <link rel="stylesheet" href="../assets/css/modules/layout.css">
-    <link rel="stylesheet" href="../assets/css/modules/cart.css">
-    <link rel="stylesheet" href="../assets/css/modules/notifications.css">
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100dvh;
+            padding: 24px;
+        }
 
-    <!-- OneSignal Web Push SDK & Notifications Module (Async) -->
-    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" async defer></script>
-    <script src="../js/modules/notifications.js" defer></script>
+        .notice-card {
+            width: 100%;
+            max-width: 520px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 40px 28px;
+            text-align: center;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
 
-    <!-- Componentes Web -->
-    <script src="../js/components/AppAgeGate.js" defer></script>
-    <script src="../js/components/AppHeader.js" defer></script>
-    <script src="../js/components/AppSidebar.js" defer></script>
-    <script src="../js/components/AppFooter.js" defer></script>
-    <script src="../js/components/AppModals.js" defer></script>
-    <script src="../js/components/AppBottomNav.js" defer></script>
+        .logo {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(245, 158, 11, 0.45);
+            margin-bottom: 20px;
+            background: #0B132B;
+        }
 
-    <script src="../js/config/badges_oferta.js" defer></script>
-    <script src="../js/config/badges_top.js" defer></script>
-    <script src="../js/config/banners_grid.js" defer></script>
-    <script src="../js/utils.js?v=4.0" defer></script>
-    <script src="../js/state.js?v=4.0" defer></script>
-    <script src="../js/cart.js?v=4.0" defer></script>
-    <script src="../js/ui.js?v=4.0" defer></script>
-    
-    <!-- Módulos JS extraídos -->
-    <script src="../js/modules/sidebar.js?v=4.0" defer></script>
-    <script src="../js/modules/search.js?v=4.0" defer></script>
-    <script src="../js/modules/products-ui.js?v=4.0" defer></script>
+        .badge {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 18px;
+        }
 
+        h1 {
+            font-size: clamp(1.5rem, 4.5vw, 2.05rem);
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 14px;
+            overflow-wrap: anywhere;
+        }
 
-    <script src="../js/app.js?v=4.0" defer></script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": ["WebSite", "GroceryStore"],
-  "name": "Gran Catador",
-  "alternateName": "Gran Catador Supermercado y Bodegón",
-  "url": "https://gran-catador.pages.dev/",
-  "logo": "https://gran-catador.pages.dev/logo.webp",
-  "description": "Supermercado y Bodegón en Barinas con delivery a domicilio.",
-  "address": { 
-    "@type": "PostalAddress", 
-    "addressLocality": "Barinas", 
-    "addressCountry": "VE" 
-  },
-  "openingHours": "Mo-Su 08:00-21:00",
-  "contactPoint": { 
-    "@type": "ContactPoint", 
-    "telephone": "+58-424-5496366", 
-    "contactType": "customer service", 
-    "availableLanguage": "Spanish" 
-  },
-  "areaServed": { 
-    "@type": "City", 
-    "name": "Barinas" 
-  }
-}
-</script>
+        .new-domain {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 2px solid rgba(245, 158, 11, 0.5);
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .new-domain:hover {
+            color: var(--accent-hover);
+            border-color: var(--accent-hover);
+        }
+
+        p {
+            font-size: 0.98rem;
+            line-height: 1.6;
+            color: var(--text-muted);
+            margin-bottom: 28px;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 340px;
+            padding: 15px 24px;
+            border-radius: 14px;
+            background: var(--accent);
+            color: #0B132B;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.28);
+            transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 14px 30px rgba(245, 158, 11, 0.36);
+        }
+
+        .cta-btn:active {
+            transform: translateY(0);
+        }
+
+        .cta-btn:focus-visible {
+            outline: 3px solid #ffffff;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 480px) {
+            .notice-card {
+                padding: 32px 20px;
+                border-radius: 20px;
+            }
+        }
+    </style>
 </head>
-
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KS9QQBL4"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-    <app-age-gate></app-age-gate>
-
-    <app-header></app-header>
-
-    <!-- Overlay para Menú Lateral -->
-    
-
-    <main id="main-content" role="main">
-
-        <div class="banners-wrapper-relative" style="position: relative; max-width: 1280px; margin: 0 auto;">
-            <div class="banners-container" id="contenedorBanners" style="padding-bottom: 15px;">
-                <div class="promo-banner"
-                    style="background: var(--item-bg); display:none; align-items:center; justify-content:center; color:var(--texto-claro); font-size:12px; font-weight:500; text-align:center; padding:20px; border: 1px solid var(--borde-color);">
-                     Banners <br>Cargando
-                </div>
-            </div>
-        </div>
-
-        <div class="main-layout-container">
-            <!-- Menú Lateral (Sidebar) de Categorías -->
-            <app-sidebar></app-sidebar>
-
-            <div class="main-products-wrapper">
-                <div class="container tools-container">
-            <h2 class="section-title">Todos los productos</h2>
-
-            <div class="filters-row-container">
-                <div class="filters-row">
-                    <label class="filter-chip chk-agotados" style="cursor:pointer;">
-                        <input type="checkbox" id="chkAgotados" onchange="aplicarFiltros()"
-                            style="accent-color:var(--color-primary);"> Ver Agotados
-                    </label>
-                </div>
-
-                <div class="sort-container">
-                    <select id="ordenarSelect" class="sort-select" onchange="aplicarFiltros()">
-                        <option value="relevancia">Ordenar por: Relevancia</option>
-                        <option value="menor">Precio: Menor a Mayor</option>
-                        <option value="mayor">Precio: Mayor a Menor</option>
-                        <option value="az">Nombre: A-Z</option>
-                    </select>
-                </div>
-            </div>
-        </div>
-
-
-        <div class="productos-grid" id="lista-productos">
-            <!-- Skeleton Loaders iniciales para mantener el layout estable (Evita CLS) -->
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-            <div class="producto-card"
-                style="pointer-events:none; border: 1px solid var(--color-border); box-shadow: none;">
-                <div class="skeleton-box"
-                    style="width: 100%; height: 160px; border-radius: var(--radius-sm, 8px); margin-bottom: 12px;">
-                </div>
-                <div class="skeleton-box" style="width: 85%; height: 16px; border-radius: 4px; margin-bottom: 8px;">
-                </div>
-                <div class="skeleton-box" style="width: 60%; height: 12px; border-radius: 4px; margin-bottom: 15px;">
-                </div>
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
-                    <div class="skeleton-box" style="width: 45%; height: 24px; border-radius: 4px;"></div>
-                    <div class="skeleton-box" style="width: 36px; height: 36px; border-radius: 50%;"></div>
-                </div>
-            </div>
-        </div>
-
-        <button id="btn-cargar-mas" class="btn-cargar-mas" onclick="cargarMasProductos()">Cargar más
-            productos...</button>
-
-        <div id="marcas-aliadas-root"></div>
-
-        </div>
-    </div>
+    <main class="notice-card">
+        <img class="logo" src="/logo.webp" alt="Gran Catador" width="88" height="88" onerror="this.style.display='none'">
+        <div class="badge">Aviso de mudanza</div>
+        <h1>
+            Nos mudamos a
+            <a class="new-domain" href="https://elcatadorbarinas.vercel.app">elcatadorbarinas.vercel.app</a>
+        </h1>
+        <p>
+            Esta página se encuentra pausada temporalmente. Visítanos en nuestra nueva dirección para ver el catálogo y realizar tus pedidos.
+        </p>
+        <a class="cta-btn" href="https://elcatadorbarinas.vercel.app">
+            Ir a elcatadorbarinas.vercel.app
+            <span aria-hidden="true">→</span>
+        </a>
     </main>
 
-    <footer class="main-footer-new" role="contentinfo">
-        <div class="container footer-container">
-            
-            <!-- Columna 1: Marca y Redes -->
-            <div class="footer-col brand-col">
-                <img src="logo.webp" alt="Logo Gran Catador" class="footer-logo" width="65" height="65" onerror="this.style.display='none'" loading="lazy">
-                <p class="footer-desc">Gran Catador Supermercado y Bodegón. Para pedidos especiales, eventos o dudas, escríbenos directamente.</p>
-                <div class="footer-social-new">
-                    <a href="https://wa.me/584245496366" target="_blank" aria-label="WhatsApp" class="social-btn whatsapp-btn"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="https://www.instagram.com/elcatador.bnas/" target="_blank" aria-label="Instagram" class="social-btn instagram-btn"><i class="fa-brands fa-instagram"></i></a>
-                </div>
-            </div>
-
-            <div class="footer-links-row">
-                <!-- Columna 2: Accesos Rápidos y Soporte -->
-                <div class="footer-col">
-                    <h3>Accesos Rápidos</h3>
-                    <ul>
-                        <li><a href="#" onclick="event.preventDefault(); irInicio();"><i class="fa-solid fa-angle-right"></i> Inicio</a></li>
-                        <li><a href="carrito/"><i class="fa-solid fa-angle-right"></i> Mi Pedido</a></li>
-                        <li><a href="#" onclick="event.preventDefault(); abrirPerfil();"><i class="fa-solid fa-angle-right"></i> Mi Perfil / Ajustes</a></li>
-                        <li><a href="#" onclick="event.preventDefault(); abrirLegales();"><i class="fa-solid fa-angle-right"></i> Políticas y Privacidad</a></li>
-                        <li><a href="#" onclick="event.preventDefault(); abrirSoporteWhatsApp();"><i class="fa-solid fa-angle-right"></i> Soporte Técnico</a></li>
-                    </ul>
-                </div>
-
-                <!-- Columna 3: Contacto -->
-                <div class="footer-col">
-                    <h3>Contacto</h3>
-                    <ul class="footer-contact-list">
-                        <li><i class="fa-solid fa-location-dot"></i> <span>Barinas, Venezuela.</span></li>
-                        <li><i class="fa-brands fa-whatsapp"></i> <span>+58 424-5496366</span></li>
-                        <li><i class="fa-regular fa-clock"></i> <span>Lun-Dom: 8:00 AM - 9:00 PM</span></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <p>© 2026 Gran Catador C.A. Todos los derechos reservados.</p>
-        </div>
-     <div id="modal-cart" class="modal-fullscreen">
-        <div class="modal-content-wrapper premium-cart-container">
-            
-            <!-- STEPPER VISUAL ELEGANTE DE 4 PASOS (POSICIONADO AL INICIO DE LA VISTA) -->
-            <div id="checkout-stepper" class="checkout-stepper-container">
-                <div class="stepper-track">
-                    <div class="stepper-line">
-                        <div id="stepper-progress-fill" class="stepper-line-fill" style="width: 0%;"></div>
-                    </div>
-                    <div class="stepper-step active" data-step="1" onclick="setCheckoutStep(1)" title="1. Mi Pedido">
-                        <div class="step-circle"><span class="step-num">1</span><i class="fa-solid fa-check step-check"></i></div>
-                        <span class="step-label">Pedido</span>
-                    </div>
-                    <div class="stepper-step" data-step="2" onclick="setCheckoutStep(2)" title="2. Opciones de Entrega">
-                        <div class="step-circle"><span class="step-num">2</span><i class="fa-solid fa-check step-check"></i></div>
-                        <span class="step-label">Entrega</span>
-                    </div>
-                    <div class="stepper-step" data-step="3" onclick="setCheckoutStep(3)" title="3. Método de Pago">
-                        <div class="step-circle"><span class="step-num">3</span><i class="fa-solid fa-check step-check"></i></div>
-                        <span class="step-label">Pago</span>
-                    </div>
-                    <div class="stepper-step" data-step="4" onclick="setCheckoutStep(4)" title="4. Confirmación">
-                        <div class="step-circle"><span class="step-num">4</span><i class="fa-solid fa-check step-check"></i></div>
-                        <span class="step-label">Confirmar</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="premium-cart-layout">
-                <!-- Columna Izquierda: Productos -->
-                <div class="premium-cart-left">
-                    <div class="cart-mobile-top-bar mobile-only">
-                        <a href="#" onclick="event.preventDefault(); irInicio();" class="btn-volver-tienda"><i class="fa-solid fa-arrow-left"></i> Volver a la tienda</a>
-                        <button type="button" class="btn-trash-mobile" onclick="vaciarCarrito()"><i class="fa-solid fa-trash-can"></i> Descartar</button>
-                    </div>
-                    <div class="desktop-only">
-                        <a href="#" onclick="event.preventDefault(); irInicio();" style="display: inline-block; margin-bottom: 15px; color: #007185; text-decoration: none; font-size: 14px;">
-                            <i class="fa-solid fa-arrow-left"></i> Volver a la tienda
-                        </a>
-                    </div>
-                    <div class="cart-header premium-cart-header">
-                        <h2>Carrito de Compras</h2>
-                        <div class="desktop-only" style="display:flex; gap:10px;">
-                            <button type="button" class="btn-trash" onclick="vaciarCarrito()" aria-label="Vaciar carrito de compras">Descartar todos los artículos</button>
-                        </div>
-                    </div>
-                    <p class="desktop-only" style="text-align: right; font-size: 13px; color: var(--color-text-muted); margin-bottom: 5px; padding-right: 15px;">Precio</p>
-                    <div id="lista-carrito"></div>
-                    <div id="cart-suggestions-container" style="display:none; margin-top: 24px;"></div>
-                </div>
-
-                <!-- Columna Derecha: Checkout / Subtotal -->
-                <div class="premium-cart-right">
-                    <div id="checkout-sections" style="display:none;">
-
-                        <!-- STEP 1: Resumen y Procesar Compra -->
-                        <div id="step-1-summary" class="premium-checkout-box order-summary-card">
-                            <div class="summary-heading">
-                                <span class="summary-title">Resumen del Pedido</span>
-                            </div>
-                            <div class="summary-row">
-                                <span>Subtotal</span>
-                                <span class="total-usd" id="totalUsdModal">$0.00</span>
-                            </div>
-                            <div class="summary-row summary-row--secondary">
-                                <span>Total estimado</span>
-                                <span class="total-bs" id="totalBsModal">0,00 Bs</span>
-                            </div>
-                            <button type="button" id="btn-procesar-compra" class="btn-checkout-primary" onclick="setCheckoutStep(2)">
-                                Procesar Compra
-                            </button>
-                            <p id="msg-cerrado" class="checkout-warning-text" style="display:none;">
-                                La tienda está cerrada en este momento.
-                            </p>
-                        </div>
-
-                        <!-- STEP 2: Opciones de Entrega -->
-                        <div id="step-2-delivery" class="checkout-step-container" style="display:none;">
-                            <div class="premium-checkout-box">
-                                <button type="button" class="btn-checkout-back" onclick="setCheckoutStep(1)">
-                                    <i class="fa-solid fa-chevron-left"></i> Volver a la lista de productos
-                                </button>
-
-                                <p class="box-title" style="margin-bottom: 14px; font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px;">
-                                    <i class="fa-solid fa-motorcycle" style="color: var(--color-accent, #D4AF37);"></i> Opciones de Entrega
-                                </p>
-                                <div class="premium-toggles">
-                                    <input type="radio" id="ret" name="metodoEntrega" value="Retiro" checked onchange="toggleDireccion()">
-                                    <label for="ret" class="premium-toggle-btn">
-                                        <div class="toggle-btn-icon"><i class="fa-solid fa-store"></i></div>
-                                        <span class="toggle-btn-title">Retiro en Tienda</span>
-                                        <span class="toggle-btn-sub">Sin costo adicional</span>
-                                    </label>
-
-                                    <input type="radio" id="del" name="metodoEntrega" value="Delivery" onchange="toggleDireccion()">
-                                    <label for="del" class="premium-toggle-btn">
-                                        <div class="toggle-btn-icon"><i class="fa-solid fa-motorcycle"></i></div>
-                                        <span class="toggle-btn-title">Delivery Express</span>
-                                        <span class="toggle-btn-sub">Envío a tu puerta</span>
-                                    </label>
-                                </div>
-                                <div style="display:flex; gap: 8px; margin-top: 10px; width: 100%; box-sizing: border-box;">
-                                    <input type="text" id="direccionDelivery" class="premium-input" placeholder="Ingresa tu dirección exacta..." style="display:none; flex-grow: 1;">
-                                    <button id="btn-geo" onclick="obtenerUbicacion()" style="display:none; background: var(--item-bg); border: 1px solid var(--color-border); border-radius: 10px; padding: 0 15px; cursor: pointer; color: var(--color-primary); font-size: 18px; transition: 0.2s;" title="Usar mi ubicación actual">
-                                        <i class="fa-solid fa-location-crosshairs"></i>
-                                    </button>
-                                </div>
-                                <button id="btnMap" class="btn-maps" onclick="abrirMapa()" style="margin-top: 12px; width: 100%; box-sizing: border-box;">
-                                    <i class="fa-solid fa-location-dot"></i> Ver ruta a la tienda
-                                </button>
-                                <textarea id="notasPedido" class="premium-input" placeholder="Añadir opciones de regalo o notas..." style="margin-top:12px; height: 60px; resize: none; width: 100%; box-sizing: border-box;"></textarea>
-
-                                <button type="button" class="btn-checkout-primary" onclick="setCheckoutStep(3)" style="margin-top: 18px; width: 100%; box-sizing: border-box;">
-                                    Continuar a Método de Pago
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- STEP 3: Método de Pago -->
-                        <div id="step-3-payment" class="checkout-step-container" style="display:none;">
-                            <div class="premium-checkout-box">
-                                <button type="button" class="btn-checkout-back" onclick="setCheckoutStep(2)">
-                                    <i class="fa-solid fa-chevron-left"></i> Volver a Opciones de Entrega
-                                </button>
-
-                                <div class="box-title" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-                                    <span><i class="fa-solid fa-wallet" style="color: var(--color-accent, #D4AF37);"></i> Método de Pago</span>
-                                    <span style="font-size: 14px; font-weight: 800; color: var(--color-primary); background: rgba(30,58,138,0.05); padding: 4px 10px; border-radius: 8px;">
-                                        <span id="totalUsdStep3">$0.00</span> <span style="font-size: 12px; font-weight: 600; color: var(--color-text-muted); margin-left: 4px;">(<span id="totalBsStep3">0,00 Bs</span>)</span>
-                                    </span>
-                                </div>
-                                <div class="premium-toggles three-cols">
-                                    <input type="radio" id="pago-efectivo" name="metodoPago" value="Efectivo" onchange="actualizarMetodoPago()" checked>
-                                    <label for="pago-efectivo" class="premium-toggle-btn">
-                                        <div class="toggle-btn-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
-                                        <span class="toggle-btn-title">Efectivo</span>
-                                        <span class="toggle-btn-sub">USD / Bs</span>
-                                    </label>
-
-                                    <input type="radio" id="pago-movil" name="metodoPago" value="Pago Movil" onchange="actualizarMetodoPago()">
-                                    <label for="pago-movil" class="premium-toggle-btn">
-                                        <div class="toggle-btn-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-                                        <span class="toggle-btn-title">Pago Móvil</span>
-                                        <span class="toggle-btn-sub">Bolívares</span>
-                                    </label>
-
-                                    <input type="radio" id="pago-zelle" name="metodoPago" value="Zelle" onchange="actualizarMetodoPago()">
-                                    <label for="pago-zelle" class="premium-toggle-btn">
-                                        <div class="toggle-btn-icon"><i class="fa-brands fa-stripe-s"></i></div>
-                                        <span class="toggle-btn-title">Zelle</span>
-                                        <span class="toggle-btn-sub">Dólares</span>
-                                    </label>
-                                </div>
-
-                                <!-- Panel: Efectivo -->
-                                <div id="box-efectivo" style="margin-top: 15px; text-align: center;">
-                                    <p style="font-size: 13px; color: var(--color-text-muted); margin-bottom: 8px; font-weight: 600;">¿Con cuánto vas a pagar?</p>
-                                    <div style="position: relative; display: flex; align-items: center; width: 100%; box-sizing: border-box;">
-                                        <span style="position: absolute; left: 16px; font-size: 18px; font-weight: 800; color: var(--color-primary); pointer-events: none;">$</span>
-                                        <input type="number" id="montoPago" class="premium-input" placeholder="0.00" onkeyup="calcularVuelto()" style="padding-left: 34px; width: 100%; box-sizing: border-box; font-size: 16px; font-weight: 700;">
-                                    </div>
-                                    <p id="res-vuelto" style="font-size:13px; margin-top:8px; display:none; font-weight:bold;"></p>
-                                </div>
-
-                                <!-- Panel: Pago Móvil -->
-                                <div id="box-pagomovil" class="payment-card" style="margin-top: 15px; display:none;">
-                                    <div class="payment-card__header">
-                                        <span class="payment-card__label">Datos Pago Móvil</span>
-                                        <span class="payment-card__pill">Transferencia</span>
-                                    </div>
-                                    <div class="data-pago-row data-pago-row--inline">
-                                        <span><b>Banco:</b> Mercantil (0105)</span>
-                                    </div>
-                                    <div class="data-pago-row">
-                                        <span>Tel: 0414-3732274</span>
-                                        <button class="btn-copy-pago" onclick="copiarDatoPago('04143732274', this)"><i class="fa-regular fa-copy"></i> Copiar</button>
-                                    </div>
-                                    <div class="data-pago-row">
-                                        <span>RIF: V-22582611</span>
-                                        <button class="btn-copy-pago" onclick="copiarDatoPago('V-22582611', this)"><i class="fa-regular fa-copy"></i> Copiar</button>
-                                    </div>
-                                    <input type="text" id="refPagoMovil" class="premium-input" placeholder="N° de Referencia (Opcional)">
-                                    <p class="payment-card__hint"><i class="fa-solid fa-camera"></i> Adjunta el capture en WhatsApp</p>
-                                </div>
-
-                                <!-- Panel: Zelle -->
-                                <div id="box-zelle" class="payment-card" style="margin-top: 15px; display:none;">
-                                    <div class="payment-card__header">
-                                        <span class="payment-card__label">Datos Zelle</span>
-                                        <span class="payment-card__pill payment-card__pill--zelle">Zelle</span>
-                                    </div>
-                                    <div class="data-pago-row">
-                                        <span class="payment-highlight">grancatadorcorp@gmail.com</span>
-                                        <button class="btn-copy-pago" onclick="copiarDatoPago('grancatadorcorp@gmail.com', this)"><i class="fa-regular fa-copy"></i> Copiar</button>
-                                    </div>
-                                    <p class="payment-detail">A nombre de: <b>Ariadna Silva</b></p>
-                                    <input type="text" id="refZelle" class="premium-input" placeholder="Nombre del Titular Zelle (Opcional)">
-                                    <p class="payment-card__hint"><i class="fa-solid fa-camera"></i> Adjunta el capture en WhatsApp</p>
-                                </div>
-
-                                <button type="button" class="btn-checkout-primary" onclick="setCheckoutStep(4)" style="margin-top: 18px; width: 100%; box-sizing: border-box;">
-                                    Continuar a Confirmación
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- STEP 4: Confirmación Final -->
-                        <div id="step-4-confirm" class="checkout-step-container" style="display:none;">
-                            <div class="premium-checkout-box order-summary-card">
-                                <button type="button" class="btn-checkout-back" onclick="setCheckoutStep(3)">
-                                    <i class="fa-solid fa-chevron-left"></i> Volver a Método de Pago
-                                </button>
-
-                                <div class="summary-heading">
-                                    <span class="summary-title">Confirmación Final</span>
-                                    <span class="summary-note">Revisa antes de enviar por WhatsApp</span>
-                                </div>
-                                <div class="summary-row">
-                                    <span>Total a Pagar</span>
-                                    <span class="total-usd" id="totalUsdModalFinal">$0.00</span>
-                                </div>
-                                <div class="summary-row summary-row--secondary">
-                                    <span>Equivalente</span>
-                                    <span class="total-bs" id="totalBsModalFinal">0,00 Bs</span>
-                                </div>
-                                <button type="button" id="btn-whatsapp" class="btn-checkout-primary btn-whatsapp-shimmer" onclick="enviarPedido()" style="margin-top: 18px; width: 100%; box-sizing: border-box;">
-                                    <i class="fa-brands fa-whatsapp btn-wa-icon-pulse"></i> <span>Enviar Pedido por WhatsApp</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <app-modals></app-modals>
-
-
-
-    <app-bottom-nav></app-bottom-nav>
-    
     <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const mc = document.getElementById('main-content');
-            if(mc) mc.style.display='none';
-            
-            const m = document.getElementById('modal-cart');
-            if(m) {
-                m.classList.remove('modal-fullscreen');
-                m.style.display='block';
-                m.style.position='relative';
-                m.style.zIndex='1';
-                m.style.padding='30px 15px 50px 15px';
-                m.style.background='transparent';
-                
-                const footer = document.querySelector('footer');
-                if (footer) {
-                    document.body.insertBefore(m, footer);
-                }
-            }
-            
-            // No ocultar los botones de cerrar de otros modales.
-            // Solo adaptamos el comportamiento si existe un bot�n espec�fico de cierre del carrito.
-            document.querySelectorAll('.modal-close-btn').forEach(btn => {
-                if (btn.getAttribute('aria-label') === 'Cerrar carrito') {
-                    btn.style.display = 'block';
-                    btn.setAttribute('onclick', "if(typeof irInicio === 'function') irInicio(); else window.location.href='../';");
-                }
-            });
-            
-            setTimeout(() => {
-                if (typeof renderizarCarrito === 'function') renderizarCarrito();
-            }, 100);
-        });
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function (registrations) {
+                registrations.forEach(function (reg) { reg.unregister(); });
+            }).catch(function () {});
+        }
+        if ('caches' in window) {
+            caches.keys().then(function (keys) {
+                keys.forEach(function (key) { caches.delete(key); });
+            }).catch(function () {});
+        }
     </script>
 </body>
-
 </html>

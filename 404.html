@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="google-site-verification" content="ZA7QjRbmmMDUPE6-TFTXAARiqqKcuY2vjA8LfvAD3cY">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="theme-color" content="#0B132B">
+    <title>Nos mudamos a elcatadorbarinas.vercel.app</title>
+    <link rel="icon" type="image/webp" href="/assets/img/logo-32x32.webp">
+    <link rel="apple-touch-icon" href="/logo.webp">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-dark: #0B132B;
+            --bg-mid: #162244;
+            --card-bg: rgba(255, 255, 255, 0.06);
+            --card-border: rgba(255, 255, 255, 0.14);
+            --accent: #F59E0B;
+            --accent-hover: #FBBF24;
+            --text-main: #F8FAFC;
+            --text-muted: #CBD5E1;
+        }
+
+        html, body {
+            min-height: 100%;
+            font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: radial-gradient(circle at top center, var(--bg-mid) 0%, var(--bg-dark) 70%);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100dvh;
+            padding: 24px;
+        }
+
+        .notice-card {
+            width: 100%;
+            max-width: 520px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 40px 28px;
+            text-align: center;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+
+        .logo {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(245, 158, 11, 0.45);
+            margin-bottom: 20px;
+            background: #0B132B;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(1.5rem, 4.5vw, 2.05rem);
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .new-domain {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 2px solid rgba(245, 158, 11, 0.5);
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .new-domain:hover {
+            color: var(--accent-hover);
+            border-color: var(--accent-hover);
+        }
+
+        p {
+            font-size: 0.98rem;
+            line-height: 1.6;
+            color: var(--text-muted);
+            margin-bottom: 28px;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 340px;
+            padding: 15px 24px;
+            border-radius: 14px;
+            background: var(--accent);
+            color: #0B132B;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.28);
+            transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 14px 30px rgba(245, 158, 11, 0.36);
+        }
+
+        .cta-btn:active {
+            transform: translateY(0);
+        }
+
+        .cta-btn:focus-visible {
+            outline: 3px solid #ffffff;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 480px) {
+            .notice-card {
+                padding: 32px 20px;
+                border-radius: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="notice-card">
+        <img class="logo" src="/logo.webp" alt="Gran Catador" width="88" height="88" onerror="this.style.display='none'">
+        <div class="badge">Aviso de mudanza</div>
+        <h1>
+            Nos mudamos a
+            <a class="new-domain" href="https://elcatadorbarinas.vercel.app">elcatadorbarinas.vercel.app</a>
+        </h1>
+        <p>
+            Esta página se encuentra pausada temporalmente. Visítanos en nuestra nueva dirección para ver el catálogo y realizar tus pedidos.
+        </p>
+        <a class="cta-btn" href="https://elcatadorbarinas.vercel.app">
+            Ir a elcatadorbarinas.vercel.app
+            <span aria-hidden="true">→</span>
+        </a>
+    </main>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function (registrations) {
+                registrations.forEach(function (reg) { reg.unregister(); });
+            }).catch(function () {});
+        }
+        if ('caches' in window) {
+            caches.keys().then(function (keys) {
+                keys.forEach(function (key) { caches.delete(key); });
+            }).catch(function () {});
+        }
+    </script>
+</body>
+</html>
